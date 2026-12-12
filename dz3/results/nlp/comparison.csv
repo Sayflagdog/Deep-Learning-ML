@@ -1,0 +1,5 @@
+run,test_accuracy,training_time_sec,trainable_params,threshold,threshold_passed
+scratch,0.8349024882313383,28.2,10997778,0.7,True
+frozen,0.8355749831876261,21.2,5634,0.6,True
+finetune,0.8944182918628111,45.5,29199402,0.85,True
+frozen_cls,0.843981170141224,13.5,5634,,

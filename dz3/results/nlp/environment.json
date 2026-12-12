@@ -1,0 +1,14 @@
+{
+  "python": "3.13.18",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.2",
+    "transformers": "5.22.2",
+    "datasets": "5.1.0",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "pandas": "2.2.3"
+  }
+}
